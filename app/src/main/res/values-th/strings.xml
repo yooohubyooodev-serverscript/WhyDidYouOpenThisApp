@@ -1,7 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">คุณเปิดแอปนี้มาทำไม?</string>
-    <string name="question">คุณเปิดแอปนี้มาทำไม?</string>
-    <string name="dont_know">ไม่รู้</string>
-    <string name="answer">คุณเปิดแอปนี้มาทำไม</string>
-    <string name="exit">ออก</string>
+    <string name="app_name">คุณเปิดแอปนี้มาทำไมคะ?</string>
+    <string name="question">คุณเปิดแอปนี้มาทำไมคะ?</string>
+    <string name="hint">ลองกดปุ่มด้านล่างดูสิคะ</string>
+    <string name="dont_know">ไม่รู้ค่ะ</string>
+    <string name="exit">ขอออกก่อนนะคะ</string>
+    <string name="exit_confirm">แตะอีกครั้งเพื่อออกค่ะ</string>
+    <string name="counter">ตอบว่าไม่รู้แล้ว %1$d ครั้งค่ะ</string>
+    <string name="milestone">ครบ %1$d ครั้งแล้วค่ะ! ยังไม่รู้อีกเหรอคะ?</string>
+    <string-array name="answers">
+        <item>ไม่รู้เหมือนกันค่ะ</item>
+        <item>ดิฉันก็งงเหมือนกันค่ะ</item>
+        <item>ลองหายใจลึกๆ แล้วค่อยคิดใหม่นะคะ</item>
+        <item>บางทีนิ้วก็เปิดเองค่ะ</item>
+        <item>ไม่เป็นไรค่ะ ไม่ต้องมีเหตุผลก็ได้นะคะ</item>
+        <item>แอปนี้ก็ไม่รู้ว่าตัวเองมีไว้ทำไมค่ะ</item>
+        <item>ถามใหม่อีกรอบก็ได้นะคะ</item>
+        <item>ยังไม่รู้อีกเหรอคะ?</item>
+        <item>เปิดแอปมาด้วยกันก็ดีแล้วค่ะ</item>
+        <item>บางทีจักรวาลก็อยากให้คุณมาอยู่นี่นะคะ</item>
+        <item>เบื่อก็เป็นเหตุผลที่ดีมากค่ะ</item>
+        <item>ดิฉันรอคุณอยู่ตลอดเลยนะคะ</item>
+        <item>ความอยากรู้อยากเห็นฆ่าแมว… แต่คุณยังอยู่นะคะ</item>
+        <item>ไม่มีคำตอบถูกหรือผิดหรอกค่ะ</item>
+        <item>คุณเปิดมาแล้ว นั่นแหละคือเรื่องราวทั้งหมดค่ะ</item>
+        <item>พล็อตทวิสต์: ดิฉันเปิดคุณต่างหากค่ะ</item>
+        <item>กดต่อสิคะ ชอบมีเพื่อนคุยค่ะ</item>
+        <item>อีกครั้งไหมคะ? เพื่อวิทยาศาสตร์ค่ะ</item>
+    </string-array>
 </resources>

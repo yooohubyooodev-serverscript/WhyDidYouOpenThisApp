@@ -62,7 +62,7 @@ class MainActivity : Activity() {
         window.navigationBarColor = Color.TRANSPARENT
         @Suppress("DEPRECATION")
         window.decorView.systemUiVisibility = View.SYSTEM_UI_FLAG_LAYOUT_STABLE or
-            View.SYSTEM_UI_FLAG_LAYOUT_FULL_SCREEN or
+            View.SYSTEM_UI_FLAG_LAYOUT_FULLSCREEN or
             View.SYSTEM_UI_FLAG_LAYOUT_HIDE_NAVIGATION
 
         root = FrameLayout(this)

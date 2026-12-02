@@ -2,7 +2,30 @@
 <resources>
     <string name="app_name">Why Did You Open This App?</string>
     <string name="question">Why did you open this app?</string>
+    <string name="hint">Try pressing the button below.</string>
     <string name="dont_know">I don\'t know</string>
-    <string name="answer">I don\'t know either.</string>
-    <string name="exit">Exit</string>
+    <string name="exit">Let me leave</string>
+    <string name="exit_confirm">Tap again to leave</string>
+    <string name="counter">Said \"I don\'t know\" %1$d times</string>
+    <string name="milestone">%1$d times already! Still don\'t know?</string>
+    <string-array name="answers">
+        <item>I don\'t know either.</item>
+        <item>I\'m confused too.</item>
+        <item>Take a deep breath, then think again.</item>
+        <item>Sometimes your thumb just opens things by itself.</item>
+        <item>It\'s okay, you don\'t need a reason.</item>
+        <item>This app doesn\'t know why it exists either.</item>
+        <item>You can ask me again, you know.</item>
+        <item>Still don\'t know?</item>
+        <item>Opening it together is good enough.</item>
+        <item>Maybe the universe wanted you here.</item>
+        <item>Boredom is a perfectly valid reason.</item>
+        <item>I was waiting for you the whole time.</item>
+        <item>Curiosity killed the cat… but you\'re still here.</item>
+        <item>There is no wrong answer. Or right one.</item>
+        <item>You opened it. That\'s the whole plot.</item>
+        <item>Plot twist: I opened you.</item>
+        <item>Keep pressing. I like the company.</item>
+        <item>One more time? For science.</item>
+    </string-array>
 </resources>
